@@ -1,0 +1,13 @@
+company,fy,metric,value,unit,basis,page,verified,note
+TCS,FY2024-25,Revenue,240000.0,crore,consolidated,2,yes,SYNTHETIC demo value - replace
+TCS,FY2024-25,Operating margin,24.3,%,consolidated,2,yes,SYNTHETIC demo value - replace
+TCS,FY2024-25,Headcount,610000.0,count,consolidated,3,yes,SYNTHETIC demo value - replace
+TCS,FY2024-25,Attrition,13.1,%,consolidated,3,yes,SYNTHETIC demo value - replace
+Infosys,FY2024-25,Revenue,160000.0,crore,consolidated,2,yes,SYNTHETIC demo value - replace
+Infosys,FY2024-25,Operating margin,21.1,%,consolidated,2,yes,SYNTHETIC demo value - replace
+Infosys,FY2024-25,Headcount,320000.0,count,consolidated,3,yes,SYNTHETIC demo value - replace
+Infosys,FY2024-25,Attrition,14.1,%,consolidated,3,yes,SYNTHETIC demo value - replace
+HCLTech,FY2024-25,Revenue,115000.0,crore,consolidated,2,yes,SYNTHETIC demo value - replace
+HCLTech,FY2024-25,Operating margin,18.3,%,consolidated,2,yes,SYNTHETIC demo value - replace
+HCLTech,FY2024-25,Headcount,220000.0,count,consolidated,3,yes,SYNTHETIC demo value - replace
+HCLTech,FY2024-25,Attrition,12.9,%,consolidated,3,yes,SYNTHETIC demo value - replace

@@ -1,0 +1,7 @@
+pymupdf>=1.24
+rank_bm25>=0.2.2
+streamlit>=1.35
+plotly>=5.20
+pandas>=2.0
+requests>=2.31
+reportlab>=4.0   # only for scripts/make_sample_pdfs.py
