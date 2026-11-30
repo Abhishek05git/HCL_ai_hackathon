@@ -72,9 +72,10 @@ streamlit run app.py
 _(Add your own as they happen; keep the timestamps.)_
 
 ## Team contributions
-- **Member 1 (name):** _three sentences: e.g. built ingestion + chunking, tested extraction on all three PDFs, wrote the scanned-PDF check._
-- **Member 2 (name):** _three sentences: retrieval, refusal gate, eval script._
-- **Member 3 (name):** _three sentences: metric extraction/verification, chart, REPORT.md._
+- **Member 1 (Abhishek):** _three sentences: e.g. built ingestion + chunking, tested extraction on all three PDFs, wrote the scanned-PDF check._
+- **Member 2 (Ayaz):** _three sentences: retrieval, refusal gate, eval script._
+- **Member 3 (Rishi):** _three sentences: metric extraction/verification, chart, REPORT.md._
+- **member4(Mohammad
 
 ## AI-assistant disclosure
 Claude (AI coding assistant) was used to scaffold the code. Every module was run by hand. `scripts/eval.py` and mocked LLM responses (good answer, invented number, fake chunk id, NOT_FOUND) were used to check citation and refusal behaviour, and the chart values were checked by hand against the PDF pages.
